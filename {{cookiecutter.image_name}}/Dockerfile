@@ -1,4 +1,4 @@
-FROM docker.io/alpine:3.19@sha256:c5b1261d6d3e43071626931fc004f70149baeba2c8ec672bd4f27761f8e1ad6b
+FROM docker.io/alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 
 LABEL maintainer="{{ cookiecutter.author }}"
 LABEL org.opencontainers.image.authors="{{ cookiecutter.author }}"
